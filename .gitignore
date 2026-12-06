@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+sample_output/run/
+sim/
+sim_kallisto/
+*.bam
+*.bai
+*.cram
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz

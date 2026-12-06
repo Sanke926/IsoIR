@@ -1,0 +1,5 @@
+independent_intron	intron_in_isoform	isoform_id	allocated_reads
+chrToy-TOY1-100-199	100-199	TOY1_A	9.0
+chrToy-TOY1-100-199	100-199	TOY1_B	3.0
+chrToy-TOY1-300-399	300-399	TOY1_A	0.0
+chrToy-TOY1-300-399	300-399	TOY1_B	0.0

@@ -1,0 +1,3 @@
+Name	Length	EffectiveLength	TPM	NumReads
+TOY1_A	160	81	750000	30
+TOY1_B	160	81	250000	10

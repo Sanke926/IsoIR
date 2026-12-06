@@ -1,0 +1,25 @@
+{
+  "IsoIR": {
+    "n_event_tests": 1041883,
+    "native_events_fdr05": 49517,
+    "native_genes_fdr05": 7633
+  },
+  "iREAD": {
+    "n_event_tests": 232511,
+    "native_events_fdr05": 23679,
+    "native_genes_fdr05": 7722
+  },
+  "shared_intron": {
+    "tested": 232506,
+    "IsoIR": 28070,
+    "iREAD": 23678,
+    "shared": 16327
+  },
+  "gene_level": {
+    "IsoIR": 4688,
+    "iREAD": 5434,
+    "shared": 3444,
+    "IsoIR_only": 1244,
+    "iREAD_only": 1990
+  }
+}

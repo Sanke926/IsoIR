@@ -1,0 +1,3 @@
+intron_id	fragments
+chrToy-100-199-TOY1	12
+chrToy-300-399-TOY1	5
